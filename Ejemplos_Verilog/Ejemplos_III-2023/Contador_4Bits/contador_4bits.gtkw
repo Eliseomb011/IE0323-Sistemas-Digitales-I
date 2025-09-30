@@ -1,0 +1,32 @@
+[*]
+[*] GTKWave Analyzer v3.3.86 (w)1999-2017 BSI
+[*] Tue Feb 23 02:43:12 2021
+[*]
+[dumpfile] "/home/pabloav/Documents/UCR/CircuitosDigitalesI/Tema8/Contador_4Bits/count4.vcd"
+[dumpfile_mtime] "Tue Feb 23 02:40:57 2021"
+[dumpfile_size] 3983
+[savefile] "/home/pabloav/Documents/UCR/CircuitosDigitalesI/Tema8/Contador_4Bits/contador_4bits.gtkw"
+[timestart] 0
+[size] 1855 1025
+[pos] -51 -51
+*-4.871587 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 223
+[signals_width] 102
+[sst_expanded] 1
+[sst_vpaned_height] 301
+@28
+[color] 2
+probador.clk
+[color] 7
+probador.enb
+[color] 7
+probador.modo[1:0]
+@24
+[color] 7
+probador.data[3:0]
+@22
+probador.Q[3:0]
+@28
+probador.rco
+[pattern_trace] 1
+[pattern_trace] 0
